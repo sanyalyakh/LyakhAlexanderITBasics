@@ -3,8 +3,6 @@ import random
 import subprocess
 import pytest
 
-# Директория самой задачи (на уровень выше директории tests)
-TASK_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 BINARY = os.path.join(TASK_DIR, "solution")
 
 LL_MIN = -(2**63)
