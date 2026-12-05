@@ -5,7 +5,6 @@
 
 #define MAX_LEN 1024
 
-/* Читает строку без символа перевода строки. Возвращает 0 при EOF. */
 static int read_line(char *buf, size_t size) {
     if (fgets(buf, (int)size, stdin) == NULL) {
         return 0;
